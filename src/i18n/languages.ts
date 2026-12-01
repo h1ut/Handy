@@ -49,4 +49,5 @@ export const LANGUAGE_METADATA: Record<
   th: { name: "Thai", nativeName: "ไทย", priority: 27 },
   hu: { name: "Hungarian", nativeName: "Magyar", priority: 28 },
   hy: { name: "Armenian", nativeName: "Հայերեն", priority: 29 },
+  ky: { name: "Kyrgyz", nativeName: "Кыргызча", priority: 30 },
 };
